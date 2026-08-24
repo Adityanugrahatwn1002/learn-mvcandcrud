@@ -5,22 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <title>Document</title>
-    <style>
-        body {
-            background-color: #0063f8; /* Warna latar belakang */
-            font-family: Arial, sans-serif;
-            text-align: center; /* Membuat semua teks di dalam body ke tengah */
-        }
-        h1 {
-            color: #e81a1a; /* Warna teks judul */
-        }
-        p {
-            color: #4a4a4a; /* Warna teks paragraf */
-        }
-    </style>
+
+    <!-- CSS Bootstrap via CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
-<body>
-    <h1>SELAMAT DATANG BROTHER AND SISTERS</h1>
-    <h3>enjoy your time in this website</h3>
+<body class="bg-white text-center" style="padding-top: 100px;">
+
+    <div class="container">
+        <!-- Judul dengan warna Biru bawaan Bootstrap (text-primary) dan tebal (fw-bold) -->
+        <h1 class="text-primary fw-bold display-5">SELAMAT DATANG BROTHER AND SISTERS</h1>
+
+        <!-- Subtitle dengan warna Abu-abu (text-secondary) -->
+        <h3 class="text-secondary fs-5 mt-3">enjoy your time in this website</h3>
+
+        <!-- Contoh Tombol Bootstrap -->
+        <button class="btn btn-primary mt-4 px-4 py-2">Jelajahi Sekarang</button>
+    </div>
+
+    <!-- JS Bootstrap via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
