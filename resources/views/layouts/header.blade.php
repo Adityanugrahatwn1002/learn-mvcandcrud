@@ -11,14 +11,14 @@
         </div>
         <div class="lh-1 text-truncate">
             <span class="fw-bold fs-6 d-block tracking-wide text-white">PLN ICON PLUS</span>
-            <small class="text-white-50 d-block" style="font-size: 10px;">InventarisApp</small>
+            <small class="text-white-50 d-block" style="font-size: 10px;">InventoryApp</small>
         </div>
     </div>
 
     <!-- User Profile & Action -->
     <div class="d-flex align-items-center gap-3 fs-6">
         <span class="d-none d-md-inline-block text-white">
-            <i class="bi bi-person-circle me-1"></i> Maimun <span class="badge bg-light text-dark ms-1">Manajemen</span>
+            <i class="bi bi-person-circle me-1"></i> Tree Fouchi <span class="badge bg-light text-dark ms-1">Manajemen</span>
         </span>
         <a href="#" class="btn btn-sm btn-outline-light d-flex align-items-center gap-1">
             <i class="bi bi-box-arrow-right"></i> <span>LOGOUT</span>
